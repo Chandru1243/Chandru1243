@@ -8,13 +8,13 @@
 
 ##  About Me
 
-- 🎓 I'm a passionate learner exploring **Software Development, Artificial Intelligence and Machine Learning**.
-- 💻 I enjoy building projects that solve real-world problems using technology.
-- 🤖 Currently exploring **Generative AI, Deep Learning, NLP, and Cloud Computing**.
-- ☁️ Interested in building and deploying applications using **Cloud technologies**.
-- 🚀 I love turning ideas into working projects and continuously improving my skills.
-- 📚 Always learning, experimenting, and building something new.
-- 🎯 My goal is to become a strong **AI-focused developer**.
+-  I'm a passionate learner exploring **Software Development, Artificial Intelligence and Machine Learning**.
+-  I enjoy building projects that solve real-world problems using technology.
+-  Currently exploring **Generative AI, Deep Learning, NLP, and Cloud Computing**.
+-  Interested in building and deploying applications using **Cloud technologies**.
+-  I love turning ideas into working projects and continuously improving my skills.
+-  Always learning, experimenting, and building something new.
+-  My goal is to become a strong **AI-focused developer**.
 
 ## 🛠️ Tech Stack
 
@@ -126,20 +126,20 @@
 
 </p>
 
-- 🧠 Deep Learning and Neural Networks
-- 🤖 Generative AI and Large Language Models
-- 💬 Natural Language Processing
-- ☁️ Google Cloud and Cloud Architecture
-- 🌐 Full-Stack Web Development
+-  Deep Learning and Neural Networks
+-  Generative AI and Large Language Models
+-  Natural Language Processing
+-  Google Cloud and Cloud Architecture
+-  Full-Stack Web Development
 
 ## 🎯 Goals
 
-- 🚀 Build useful real-world applications
-- 🤖 Develop AI-powered projects
-- ☁️ Learn cloud deployment and architecture
-- 💻 Improve my problem-solving and programming skills
-- 🌱 Contribute to open-source projects
-- 📈 Continuously learn and grow as a developer
+-  Build useful real-world applications
+-  Develop AI-powered projects
+-  Learn cloud deployment and architecture
+-  Improve my problem-solving and programming skills
+-  Contribute to open-source projects
+-  Continuously learn and grow as a developer
 
 ## 🌐 Connect With Me
 
@@ -161,21 +161,16 @@
 
 <p align="center">
   <a href="mailto:chandrut1437@gmail.com">
-    📧 Email Me
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Me" />
   </a>
 </p>
+
 
 
 ## 👀 Profile Views
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Chandru1243&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
-</p>
-
-## 🐍 My Contributions
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Chandru1243/Chandru1243/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" />
 </p>
 
 ---
