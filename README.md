@@ -165,13 +165,14 @@
   </a>
 </p>
 
+
 ## 👀 Profile Views
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Chandru1243&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
 </p>
 
-##  My Contributions
+## 🐍 My Contributions
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Chandru1243/Chandru1243/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" />
@@ -184,14 +185,8 @@
 </p>
 
 <p align="center">
-  <i>Keep learning • Keep building • Keep growing </i>
+  <i>Keep learning • Keep building • Keep growing 🚀</i>
 </p>
-
-
-
-
-
-
 
 
 
