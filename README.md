@@ -64,7 +64,7 @@
 
 > A modern web application built with a focus on usability and performance.
 
-**Tech:** HTML • CSS • JavaScript • React
+**Tech:** HTML • CSS • JavaScript 
 
 [🔗 View Project](https://chandru1243.github.io/shopeasy-ecommerce/)
 
