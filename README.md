@@ -66,7 +66,7 @@
 
 **Tech:** HTML • CSS • JavaScript • React
 
-[🔗 View Project](https://github.com/Chandru1243)
+[🔗 View Project](https://chandru1243.github.io/shopeasy-ecommerce/)
 
 </td>
 </tr>
