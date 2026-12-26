@@ -44,15 +44,15 @@
 <tr>
 <td width="50%">
 
-### 🤖 AI / Machine Learning Project
+### 🛒 E-Commerce Project
 
-**Project Name**
+**ShopEasy**
 
-> A machine learning project designed to solve a real-world problem.
+>  An online store with a shopping cart, user login, guest checkout and Cash on Delivery orders, with data saved in the browser
 
-**Tech:** Python • Machine Learning • Pandas • NumPy
+**Tech:** HTML • CSS • JavaScript • localStorage
 
-[🔗 View Project](https://github.com/Chandru1243)
+[🔗 View Project](https://chandru1243.github.io/shopeasy-ecommerce/)
 
 </td>
 
@@ -60,13 +60,13 @@
 
 ### 🌐 Web Development Project
 
-**Project Name**
+**Student Management System**
 
-> A modern web application built with a focus on usability and performance.
+>  A web app with a secure admin login to add, edit, search, filter and delete student records.
 
-**Tech:** HTML • CSS • JavaScript 
+**Tech:** Python • Flask • PostgreSQL • SQLite • HTML • CSS • JavaScript • Bootstrap 
 
-[🔗 View Project](https://chandru1243.github.io/shopeasy-ecommerce/)
+[🔗 View Project](https://student-management-system-bngr.onrender.com)
 
 </td>
 </tr>
